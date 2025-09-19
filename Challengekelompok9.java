@@ -1,0 +1,23 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package challengekelompok9;
+
+/**
+ *
+ * @author Asus
+ */
+public class Challengekelompok9 {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        
+        System.out.println("Meuthi'ah Fatma Amir");
+        System.out.println("Meuthi'ah");
+        // TODO code application logic here
+    }
+    
+}
